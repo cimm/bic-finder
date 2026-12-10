@@ -21,7 +21,7 @@
     version = "0.3.0";
   };
   bic-finder = {
-    dependencies = ["base64" "csv" "iso-iban" "ostruct" "roo" "rubyzip" "smarter_csv"];
+    dependencies = ["base64" "csv" "iso-iban" "ostruct" "roo" "rubyzip"];
     groups = ["default"];
     platforms = [];
     source = {
@@ -182,17 +182,6 @@
       type = "gem";
     };
     version = "1.3.0";
-  };
-  smarter_csv = {
-    dependencies = ["bigdecimal"];
-    groups = ["default"];
-    platforms = [];
-    source = {
-      remotes = ["https://rubygems.org"];
-      sha256 = "0yv90cyv79qvni96m37ddkwga5ji1sxbr8hh5vv28yqal7x53igy";
-      type = "gem";
-    };
-    version = "1.19.0";
   };
   vcr = {
     groups = ["development"];

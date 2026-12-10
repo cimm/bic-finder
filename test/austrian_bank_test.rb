@@ -3,7 +3,7 @@ require_relative 'test_helper'
 module BicFinder
   describe AustrianBank do
     it 'knows where its remote source lives' do
-      source_uri = URI.parse('https://www.oenb.at/idakilz/kiverzeichnis?action=downloadAllData')
+      source_uri = URI.parse('https://www.oenb.at/docroot/downloads_observ/sepa-zv-vz_gesamt.csv')
       assert_equal(AustrianBank::REMOTE_SOURCE_URI, source_uri)
     end
 
