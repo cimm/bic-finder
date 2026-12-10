@@ -3700,7 +3700,7 @@ http_interactions:
   recorded_at: Thu, 25 Oct 2018 21:33:31 GMT
 - request:
     method: get
-    uri: https://www.nbb.be/doc/be/be/protocol/current_codes.xlsx
+    uri: https://www.nbb.be/doc/be/be/protocol/grouped_list_current.xlsx
     body:
       encoding: US-ASCII
       string: ''

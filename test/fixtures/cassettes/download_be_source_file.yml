@@ -2,7 +2,7 @@
 http_interactions:
 - request:
     method: get
-    uri: https://www.nbb.be/doc/be/be/protocol/current_codes.xlsx
+    uri: https://www.nbb.be/doc/be/be/protocol/grouped_list_current.xlsx
     body:
       encoding: US-ASCII
       string: ''

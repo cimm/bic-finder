@@ -3,7 +3,7 @@ require_relative 'test_helper'
 module BicFinder
   describe BelgianBank do
     it 'knows where its remote source lives' do
-      source_uri = URI.parse('https://www.nbb.be/doc/be/be/protocol/current_codes.xlsx')
+      source_uri = URI.parse('https://www.nbb.be/doc/be/be/protocol/grouped_list_current.xlsx')
       assert_equal(BelgianBank::REMOTE_SOURCE_URI, source_uri)
     end
 
